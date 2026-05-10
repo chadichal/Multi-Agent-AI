@@ -1,0 +1,6 @@
+title,domain,year,summary,source_url
+AI in Healthcare Outcomes,healthcare,2024,"Hospitals using AI-assisted diagnostics report faster triage, reduced diagnostic variance, and better patient throughput in pilot studies.","https://www.kaggle.com/datasets"
+Renewable Energy Forecasting,energy,2023,"Machine learning forecasting for solar and wind generation improves grid balancing and reduces reserve costs in utility simulations.","https://www.kaggle.com/datasets"
+NLP for Customer Support,enterprise,2024,"Transformer-based ticket routing and response suggestion systems reduce response time and increase first-contact resolution.","https://www.kaggle.com/datasets"
+Fraud Detection with Graph ML,finance,2024,"Graph-based anomaly detection identifies coordinated fraud rings earlier than rule-based systems in benchmark datasets.","https://www.kaggle.com/datasets"
+AI Supply Chain Optimization,logistics,2025,"Demand prediction and route optimization models improve inventory turnover and lower logistics costs in multi-region operations.","https://www.kaggle.com/datasets"

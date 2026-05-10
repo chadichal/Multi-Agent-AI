@@ -1,0 +1,52 @@
+ai-research-assistant/
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── agents/
+│   │   │   ├── __init__.py
+│   │   │   ├── base_agent.py
+│   │   │   ├── coordinator.py
+│   │   │   ├── planner_agent.py
+│   │   │   ├── research_agent.py
+│   │   │   ├── analyzer_agent.py
+│   │   │   ├── writer_agent.py
+│   │   │   └── reviewer_agent.py
+│   │   ├── api/
+│   │   │   ├── __init__.py
+│   │   │   ├── routes.py
+│   │   │   └── websocket.py
+│   │   ├── rag/
+│   │   │   ├── __init__.py
+│   │   │   ├── vector_store.py
+│   │   │   ├── embeddings.py
+│   │   │   ├── document_processor.py
+│   │   │   └── retriever.py
+│   │   ├── models/
+│   │   │   ├── __init__.py
+│   │   │   ├── llm_manager.py
+│   │   │   └── bert_model.py
+│   │   └── utils/
+│   │       ├── __init__.py
+│   │       ├── logger.py
+│   │       ├── metrics.py
+│   │       └── cache.py
+│   ├── requirements.txt
+│   └── Dockerfile
+├── frontend/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── index.css
+│   │   ├── index.js
+│   │   ├── App.js
+│   │   ├── App.css
+│   │   └── components/
+│   │       ├── ChatMessage.js
+│   │       ├── AgentStatus.js
+│   │       ├── ResearchPanel.js
+│   │       └── ReportViewer.js
+│   ├── package.json
+│   └── Dockerfile
+├── docker-compose.yml
+└── README.md
